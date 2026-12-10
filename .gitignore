@@ -1,0 +1,15 @@
+# Raw datasets (too large for GitHub; keep directory via .gitkeep)
+data/*
+!data/.gitkeep
+
+# macOS & Editor files
+.DS_Store
+.vscode/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
