@@ -1,0 +1,5 @@
+model,paradigm,pr_auc,roc_auc
+Random Forest,Supervised - Bagging,1.0,1.0
+HistGradientBoosting,Supervised - Boosting,0.9996,0.9996
+Logistic Regression (Scaled + Balanced),Supervised - Linear,0.9996,0.9996
+Isolation Forest (Unsupervised),Unsupervised - Anomaly,0.7402,0.9914
