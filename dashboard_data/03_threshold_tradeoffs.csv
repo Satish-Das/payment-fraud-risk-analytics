@@ -1,4 +1,4 @@
-threshold,tp_caught,fp_blocked,recall_pct,precision_pct,dollars_saved_pct
+threshold,true_positives_caught,false_positives_blocked,fraud_recall_pct,alert_precision_pct,fraud_dollars_saved_pct
 0.1,2591,0,99.96,100.0,99.99
 0.25,2591,0,99.96,100.0,99.99
 0.5,2591,0,99.96,100.0,99.99
